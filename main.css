@@ -1,0 +1,31 @@
+.box1 {
+    /* height: 600px; */
+    background-color: gray;
+    padding: 10px;
+}
+
+.box2 {
+    background-color: yellow;
+    width: 100%;
+    height: 20px;
+}
+
+.box3 {
+    background-color: white;
+    width: 100%;
+    height: 20px;
+}
+
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 600px;
+}
+
+.row .chiziq {
+    width: 100px;
+    height: 20px;
+    background-color: white;
+}
